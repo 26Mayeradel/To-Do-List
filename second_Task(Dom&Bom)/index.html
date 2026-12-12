@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>My To-Do List</h1>
+        <p class="subtitle">Keep track of your daily tasks</p>
+
+        <div class="input-box">
+            <input type="text" id="taskInput" placeholder="Enter a new task...">
+            <button id="addBtn">Add Task</button>
+        </div>
+
+        <p id="inputMessage"></p>
+
+        <div class="task-info">
+            <span>Total Tasks: <span id="taskCount">0</span></span>
+            <button id="clearBtn">Clear All</button>
+        </div>
+
+        <ul id="taskList">
+            <!-- Tasks will be added here using JavaScript -->
+        </ul>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
